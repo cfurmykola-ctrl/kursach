@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PRK2", "PRK2\PRK2.csproj", "{04473C0C-F1C6-4336-82F7-03A80E43823C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{04473C0C-F1C6-4336-82F7-03A80E43823C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04473C0C-F1C6-4336-82F7-03A80E43823C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04473C0C-F1C6-4336-82F7-03A80E43823C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04473C0C-F1C6-4336-82F7-03A80E43823C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2761C83A-056F-4D1D-8159-6433B0B7E9B3}
+	EndGlobalSection
+EndGlobal
