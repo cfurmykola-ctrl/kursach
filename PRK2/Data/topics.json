@@ -1,0 +1,264 @@
+[
+  {
+    "TitleUk": "Множини",
+    "TitleEn": "Sets",
+    "DescriptionUk": "Множина — це сукупність об’єктів, які розглядаються як єдине ціле. Об’єкти множини називаються елементами. Множини використовуються для опису груп предметів, чисел, символів або інших об’єктів. У дискретній математиці множини є основою для вивчення відношень, функцій, графів та логічних структур.",
+    "DescriptionEn": "A set is a collection of objects considered as a single whole. The objects of a set are called elements. Sets are used to describe groups of items, numbers, symbols, or other objects. In discrete mathematics, sets are the basis for studying relations, functions, graphs, and logical structures.",
+    "ExampleUk": "Приклад: множина парних чисел до 10: {2, 4, 6, 8, 10}.",
+    "ExampleEn": "Example: the set of even numbers up to 10: {2, 4, 6, 8, 10}.",
+    "Subtopics": [
+      {
+        "TitleUk": "Операції над множинами",
+        "TitleEn": "Set operations",
+        "DescriptionUk": "Основними операціями над множинами є об’єднання, перетин, різниця та доповнення. Об’єднання містить усі елементи двох множин. Перетин містить лише спільні елементи. Різниця містить елементи однієї множини, яких немає в іншій.",
+        "DescriptionEn": "The main operations on sets are union, intersection, difference, and complement. Union contains all elements of two sets. Intersection contains only common elements. Difference contains elements of one set that are not present in another.",
+        "ExampleUk": "Приклад: A={1,2,3}, B={3,4}. Тоді A∪B={1,2,3,4}, A∩B={3}.",
+        "ExampleEn": "Example: A={1,2,3}, B={3,4}. Then A∪B={1,2,3,4}, A∩B={3}.",
+        "Subtopics": []
+      },
+      {
+        "TitleUk": "Підмножини",
+        "TitleEn": "Subsets",
+        "DescriptionUk": "Підмножина — це множина, усі елементи якої належать іншій множині. Якщо кожен елемент множини A належить множині B, то A є підмножиною B. Поняття підмножини використовується для порівняння структур даних і логічних груп.",
+        "DescriptionEn": "A subset is a set whose elements all belong to another set. If every element of set A belongs to set B, then A is a subset of B. The concept of a subset is used to compare data structures and logical groups.",
+        "ExampleUk": "Приклад: {1,2} ⊆ {1,2,3,4}.",
+        "ExampleEn": "Example: {1,2} ⊆ {1,2,3,4}.",
+        "Subtopics": []
+      }
+    ]
+  },
+  {
+    "TitleUk": "Логіка висловлювань",
+    "TitleEn": "Propositional logic",
+    "DescriptionUk": "Логіка висловлювань вивчає твердження, які можуть бути істинними або хибними. Вона використовується для побудови умов, логічних виразів і правил прийняття рішень у програмуванні. Основними операціями є заперечення, кон’юнкція, диз’юнкція та імплікація.",
+    "DescriptionEn": "Propositional logic studies statements that can be true or false. It is used to build conditions, logical expressions, and decision-making rules in programming. The main operations are negation, conjunction, disjunction, and implication.",
+    "ExampleUk": "Приклад: якщо p=\"йде дощ\", то ¬p означає \"дощу немає\".",
+    "ExampleEn": "Example: if p=\"it is raining\", then ¬p means \"it is not raining\".",
+    "Subtopics": [
+      {
+        "TitleUk": "Кон’юнкція",
+        "TitleEn": "Conjunction",
+        "DescriptionUk": "Кон’юнкція — це логічна операція «і». Вона є істинною лише тоді, коли обидва висловлювання істинні. У програмуванні кон’юнкція часто використовується в умовах, коли треба перевірити одночасне виконання кількох вимог.",
+        "DescriptionEn": "Conjunction is the logical AND operation. It is true only when both statements are true. In programming, conjunction is often used in conditions when several requirements must be satisfied at the same time.",
+        "ExampleUk": "Приклад: (вік >= 18) && (має_документ).",
+        "ExampleEn": "Example: (age >= 18) && (has_id).",
+        "Subtopics": []
+      },
+      {
+        "TitleUk": "Диз’юнкція",
+        "TitleEn": "Disjunction",
+        "DescriptionUk": "Диз’юнкція — це логічна операція «або». Вона є істинною, якщо хоча б одне з висловлювань істинне. У програмуванні ця операція використовується для перевірки альтернативних умов.",
+        "DescriptionEn": "Disjunction is the logical OR operation. It is true if at least one of the statements is true. In programming, this operation is used to check alternative conditions.",
+        "ExampleUk": "Приклад: (роль == \"admin\") || (роль == \"moderator\").",
+        "ExampleEn": "Example: (role == \"admin\") || (role == \"moderator\").",
+        "Subtopics": []
+      }
+    ]
+  },
+  {
+    "TitleUk": "Теорія графів",
+    "TitleEn": "Graph theory",
+    "DescriptionUk": "Теорія графів вивчає об’єкти, що складаються з вершин і ребер. Графи використовуються для моделювання зв’язків між об’єктами, маршрутів, комп’ютерних мереж, соціальних зв’язків і структур даних. У програмуванні графи часто застосовуються для пошуку шляхів та аналізу залежностей.",
+    "DescriptionEn": "Graph theory studies objects consisting of vertices and edges. Graphs are used to model relationships between objects, routes, computer networks, social connections, and data structures. In programming, graphs are often used for pathfinding and dependency analysis.",
+    "ExampleUk": "Приклад: карта метро, де станції — вершини, а переходи — ребра.",
+    "ExampleEn": "Example: a metro map where stations are vertices and connections are edges.",
+    "Subtopics": [
+      {
+        "TitleUk": "Вершини і ребра",
+        "TitleEn": "Vertices and edges",
+        "DescriptionUk": "Вершина — це основний елемент графа, який позначає об’єкт. Ребро показує зв’язок між двома вершинами. Якщо ребро має напрям, граф називається орієнтованим.",
+        "DescriptionEn": "A vertex is a basic element of a graph that represents an object. An edge shows a connection between two vertices. If an edge has a direction, the graph is called directed.",
+        "ExampleUk": "Приклад: вершини A і B з'єднані ребром A-B.",
+        "ExampleEn": "Example: vertices A and B connected by edge A-B.",
+        "Subtopics": []
+      },
+      {
+        "TitleUk": "Шляхи у графах",
+        "TitleEn": "Paths in graphs",
+        "DescriptionUk": "Шлях у графі — це послідовність вершин, з’єднаних ребрами. Шляхи використовуються для пошуку маршрутів, аналізу мереж і визначення зв’язності між елементами.",
+        "DescriptionEn": "A path in a graph is a sequence of vertices connected by edges. Paths are used for route searching, network analysis, and determining connectivity between elements.",
+        "ExampleUk": "Приклад шляху: A → C → D → F.",
+        "ExampleEn": "Example path: A → C → D → F.",
+        "Subtopics": []
+      }
+    ]
+  },
+  {
+    "TitleUk": "Комбінаторика",
+    "TitleEn": "Combinatorics",
+    "DescriptionUk": "Комбінаторика вивчає способи вибору, розміщення та впорядкування об’єктів. Вона використовується для підрахунку кількості можливих варіантів у задачах. Комбінаторика важлива в алгоритмах, теорії ймовірностей, криптографії та аналізі даних.",
+    "DescriptionEn": "Combinatorics studies ways of selecting, arranging, and ordering objects. It is used to count the number of possible variants in problems. Combinatorics is important in algorithms, probability theory, cryptography, and data analysis.",
+    "ExampleUk": "Приклад: скільки способів розсадити 5 людей за столом.",
+    "ExampleEn": "Example: how many ways to seat 5 people at a table.",
+    "Subtopics": [
+      {
+        "TitleUk": "Перестановки",
+        "TitleEn": "Permutations",
+        "DescriptionUk": "Перестановка — це впорядкування всіх елементів множини. Якщо є n елементів, то кількість перестановок дорівнює n!. Перестановки використовуються тоді, коли порядок елементів має значення.",
+        "DescriptionEn": "A permutation is an ordering of all elements of a set. If there are n elements, the number of permutations is n!. Permutations are used when the order of elements matters.",
+        "ExampleUk": "Приклад: ABC, ACB, BAC ... — перестановки літер A, B, C.",
+        "ExampleEn": "Example: ABC, ACB, BAC ... are permutations of A, B, C.",
+        "Subtopics": []
+      },
+      {
+        "TitleUk": "Комбінації",
+        "TitleEn": "Combinations",
+        "DescriptionUk": "Комбінація — це вибір елементів без урахування порядку. Комбінації використовуються тоді, коли важливо лише те, які елементи вибрані, а не їх порядок.",
+        "DescriptionEn": "A combination is a selection of elements without considering order. Combinations are used when only the selected elements matter, not their order.",
+        "ExampleUk": "Приклад: вибір 2 студентів із 5 — C(5,2)=10.",
+        "ExampleEn": "Example: choosing 2 students from 5 gives C(5,2)=10.",
+        "Subtopics": []
+      }
+    ]
+  },
+  {
+    "TitleUk": "Відношення",
+    "TitleEn": "Relations",
+    "DescriptionUk": "Відношення описує зв’язок між елементами множин. У дискретній математиці відношення використовуються для опису залежностей, порівнянь, порядку та відповідностей між об’єктами. Вони можуть бути рефлексивними, симетричними, транзитивними або антисиметричними.",
+    "DescriptionEn": "A relation describes a connection between elements of sets. In discrete mathematics, relations are used to describe dependencies, comparisons, order, and correspondences between objects. They can be reflexive, symmetric, transitive, or antisymmetric.",
+    "ExampleUk": "Приклад: відношення \"<\" на множині натуральних чисел.",
+    "ExampleEn": "Example: the \"<\" relation on natural numbers.",
+    "Subtopics": [
+      {
+        "TitleUk": "Бінарні відношення",
+        "TitleEn": "Binary relations",
+        "DescriptionUk": "Бінарне відношення встановлює зв’язок між двома елементами. Найчастіше воно подається як множина впорядкованих пар. Такі відношення широко застосовуються в базах даних і математичній логіці.",
+        "DescriptionEn": "A binary relation establishes a connection between two elements. It is often represented as a set of ordered pairs. Such relations are widely used in databases and mathematical logic.",
+        "ExampleUk": "Приклад: R={(1,2),(2,3),(3,4)}.",
+        "ExampleEn": "Example: R={(1,2),(2,3),(3,4)}.",
+        "Subtopics": []
+      }
+    ]
+  },
+  {
+    "TitleUk": "Функції",
+    "TitleEn": "Functions",
+    "DescriptionUk": "Функція встановлює відповідність між елементами двох множин. Кожному елементу області визначення відповідає рівно один елемент області значень. Функції широко використовуються в математиці, програмуванні та моделюванні процесів.",
+    "DescriptionEn": "A function establishes a correspondence between elements of two sets. Each element of the domain corresponds to exactly one element of the range. Functions are widely used in mathematics, programming, and process modeling.",
+    "ExampleUk": "Приклад: f(x)=x^2, де x з {1,2,3} дає {1,4,9}.",
+    "ExampleEn": "Example: f(x)=x^2, where x from {1,2,3} maps to {1,4,9}.",
+    "Subtopics": [
+      {
+        "TitleUk": "Область визначення",
+        "TitleEn": "Domain",
+        "DescriptionUk": "Область визначення — це множина всіх значень, для яких функція має зміст. У програмуванні це можна порівняти з допустимими вхідними даними.",
+        "DescriptionEn": "The domain is the set of all values for which a function is defined. In programming, it can be compared to valid input data.",
+        "ExampleUk": "Приклад: для f(x)=1/x область визначення — всі x, крім 0.",
+        "ExampleEn": "Example: for f(x)=1/x the domain is all x except 0.",
+        "Subtopics": []
+      },
+      {
+        "TitleUk": "Область значень",
+        "TitleEn": "Range",
+        "DescriptionUk": "Область значень — це множина всіх можливих результатів функції. Вона показує, які значення може повернути функція.",
+        "DescriptionEn": "The range is the set of all possible results of a function. It shows what values a function can return.",
+        "ExampleUk": "Приклад: для f(x)=x^2 при x∈R область значень — [0,+∞).",
+        "ExampleEn": "Example: for f(x)=x^2 over real x, the range is [0,+∞).",
+        "Subtopics": []
+      }
+    ]
+  },
+  {
+    "TitleUk": "Булева алгебра",
+    "TitleEn": "Boolean algebra",
+    "DescriptionUk": "Булева алгебра працює з двома значеннями: істина та хиба. Вона є основою цифрової логіки, умовних операторів і логічних схем. У програмуванні булева алгебра використовується для створення умов та перевірок.",
+    "DescriptionEn": "Boolean algebra works with two values: true and false. It is the basis of digital logic, conditional operators, and logic circuits. In programming, Boolean algebra is used to create conditions and checks.",
+    "ExampleUk": "Приклад: (A AND B) OR NOT C.",
+    "ExampleEn": "Example: (A AND B) OR NOT C.",
+    "Subtopics": [
+      {
+        "TitleUk": "Логічні операції",
+        "TitleEn": "Logical operations",
+        "DescriptionUk": "До основних логічних операцій належать AND, OR та NOT. Вони дозволяють будувати складні логічні вирази та керувати виконанням програм.",
+        "DescriptionEn": "The main logical operations include AND, OR, and NOT. They allow building complex logical expressions and controlling program execution.",
+        "ExampleUk": "Приклад: if (isActive && !isBlocked) { ... }",
+        "ExampleEn": "Example: if (isActive && !isBlocked) { ... }",
+        "Subtopics": []
+      }
+    ]
+  },
+  {
+    "TitleUk": "Алгоритми",
+    "TitleEn": "Algorithms",
+    "DescriptionUk": "Алгоритм — це скінченна послідовність дій, призначена для розв’язання певної задачі. Алгоритми є основою програмування, оскільки будь-яка програма складається з набору інструкцій, які виконуються у певному порядку.",
+    "DescriptionEn": "An algorithm is a finite sequence of actions designed to solve a specific problem. Algorithms are the foundation of programming because every program consists of instructions executed in a certain order.",
+    "ExampleUk": "Приклад: алгоритм знаходження максимального числа у масиві.",
+    "ExampleEn": "Example: an algorithm to find the maximum value in an array.",
+    "Subtopics": [
+      {
+        "TitleUk": "Лінійні алгоритми",
+        "TitleEn": "Linear algorithms",
+        "DescriptionUk": "Лінійний алгоритм виконує дії послідовно, одну за одною. У такому алгоритмі немає розгалужень або повторень.",
+        "DescriptionEn": "A linear algorithm performs actions sequentially, one after another. Such an algorithm has no branching or repetition.",
+        "ExampleUk": "Приклад: зчитати число, додати 10, вивести результат.",
+        "ExampleEn": "Example: read a number, add 10, print the result.",
+        "Subtopics": []
+      },
+      {
+        "TitleUk": "Розгалужені алгоритми",
+        "TitleEn": "Branching algorithms",
+        "DescriptionUk": "Розгалужений алгоритм містить умови, від яких залежить подальше виконання дій. У програмуванні такі алгоритми реалізуються за допомогою операторів if, else та switch.",
+        "DescriptionEn": "A branching algorithm contains conditions that determine further actions. In programming, such algorithms are implemented using if, else, and switch statements.",
+        "ExampleUk": "Приклад: якщо score >= 60 — \"зараховано\", інакше — \"незараховано\".",
+        "ExampleEn": "Example: if score >= 60 then \"pass\", else \"fail\".",
+        "Subtopics": []
+      }
+    ]
+  },
+  {
+    "TitleUk": "Структури даних",
+    "TitleEn": "Data structures",
+    "DescriptionUk": "Структури даних — це способи організації інформації для ефективного зберігання, пошуку та обробки. Вибір структури даних впливає на швидкість і зручність роботи програми.",
+    "DescriptionEn": "Data structures are ways of organizing information for efficient storage, search, and processing. The choice of a data structure affects the speed and convenience of a program.",
+    "ExampleUk": "Приклад: для пошуку по ключу краще використати словник (hash map).",
+    "ExampleEn": "Example: for key-based lookup, a dictionary (hash map) is usually better.",
+    "Subtopics": [
+      {
+        "TitleUk": "Списки",
+        "TitleEn": "Lists",
+        "DescriptionUk": "Список — це впорядкована колекція елементів. У програмуванні списки дозволяють зберігати змінну кількість об’єктів і зручно працювати з ними.",
+        "DescriptionEn": "A list is an ordered collection of elements. In programming, lists allow storing a variable number of objects and working with them conveniently.",
+        "ExampleUk": "Приклад: список покупок [\"хліб\", \"молоко\", \"яблука\"].",
+        "ExampleEn": "Example: a shopping list [\"bread\", \"milk\", \"apples\"].",
+        "Subtopics": []
+      },
+      {
+        "TitleUk": "Дерева",
+        "TitleEn": "Trees",
+        "DescriptionUk": "Дерево — це ієрархічна структура даних, що складається з вузлів. У даному проєкті дерево використовується для відображення тем і підтем.",
+        "DescriptionEn": "A tree is a hierarchical data structure consisting of nodes. In this project, a tree is used to display topics and subtopics.",
+        "ExampleUk": "Приклад: файлова система, де папки мають вкладені папки та файли.",
+        "ExampleEn": "Example: a file system where folders contain subfolders and files.",
+        "Subtopics": []
+      }
+    ]
+  },
+  {
+    "TitleUk": "Рекурсія",
+    "TitleEn": "Recursion",
+    "DescriptionUk": "Рекурсія — це спосіб розв’язання задачі, коли функція викликає саму себе. Вона часто використовується для обробки дерев, вкладених структур і задач, які можна поділити на менші підзадачі.",
+    "DescriptionEn": "Recursion is a way of solving a problem where a function calls itself. It is often used to process trees, nested structures, and problems that can be divided into smaller subproblems.",
+    "ExampleUk": "Приклад: обчислення факторіала n! через n * (n-1)!",
+    "ExampleEn": "Example: computing factorial n! via n * (n-1)!",
+    "Subtopics": [
+      {
+        "TitleUk": "Базовий випадок",
+        "TitleEn": "Base case",
+        "DescriptionUk": "Базовий випадок — це умова, яка зупиняє рекурсивні виклики. Без базового випадку рекурсія може виконуватися нескінченно.",
+        "DescriptionEn": "The base case is a condition that stops recursive calls. Without a base case, recursion may run indefinitely.",
+        "ExampleUk": "Приклад: if (n == 0) return 1; — базовий випадок для факторіала.",
+        "ExampleEn": "Example: if (n == 0) return 1; — base case for factorial.",
+        "Subtopics": []
+      },
+      {
+        "TitleUk": "Рекурсивний виклик",
+        "TitleEn": "Recursive call",
+        "DescriptionUk": "Рекурсивний виклик — це звернення функції до самої себе з новими параметрами. Кожен новий виклик має наближати задачу до базового випадку.",
+        "DescriptionEn": "A recursive call is when a function calls itself with new parameters. Each new call should bring the problem closer to the base case.",
+        "ExampleUk": "Приклад: return n * Factorial(n - 1);",
+        "ExampleEn": "Example: return n * Factorial(n - 1);",
+        "Subtopics": []
+      }
+    ]
+  }
+]

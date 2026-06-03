@@ -1,0 +1,60 @@
+<Page x:Class="PRK2.Views.SettingsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="SettingsPage"
+      Background="{DynamicResource BackgroundBrush}">
+
+    <Grid Margin="20">
+        <Border Background="{DynamicResource PanelBrush}"
+                CornerRadius="10"
+                Padding="30">
+
+            <StackPanel Width="420"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Top">
+
+                <TextBlock Text="{DynamicResource Settings}"
+                           FontSize="24"
+                           TextAlignment="Center"
+                           Margin="0,0,0,30"/>
+
+                <TextBlock Text="{DynamicResource Language}"
+                           FontSize="16"
+                           Margin="0,0,0,5"/>
+
+                <ComboBox x:Name="LanguageComboBox"
+                          Height="35"
+                          SelectedIndex="0"
+                          Background="{DynamicResource InputBackgroundBrush}"
+                          Foreground="{DynamicResource ForegroundBrush}"
+                          BorderBrush="{DynamicResource InputBorderBrush}"
+                          Margin="0,0,0,25">
+                    <ComboBoxItem Content="Українська"/>
+                    <ComboBoxItem Content="English"/>
+                </ComboBox>
+
+                <TextBlock Text="{DynamicResource Theme}"
+                           FontSize="16"
+                           Margin="0,0,0,5"/>
+
+                <ComboBox x:Name="ThemeComboBox"
+                          Height="35"
+                          SelectedIndex="0"
+                          Background="{DynamicResource InputBackgroundBrush}"
+                          Foreground="{DynamicResource ForegroundBrush}"
+                          BorderBrush="{DynamicResource InputBorderBrush}"
+                          Margin="0,0,0,30">
+                    <ComboBoxItem Content="{DynamicResource LightTheme}"/>
+                    <ComboBoxItem Content="{DynamicResource DarkTheme}"/>
+                </ComboBox>
+
+                <Button Content="{DynamicResource ApplyText}"
+                        Width="180"
+                        Height="38"
+                        HorizontalAlignment="Center"
+                        Click="Apply_Click"/>
+
+            </StackPanel>
+        </Border>
+    </Grid>
+</Page>

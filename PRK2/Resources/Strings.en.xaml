@@ -1,0 +1,67 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <!-- Auth -->
+    <sys:String x:Key="AppTitle">Interactive Knowledge Map</sys:String>
+    <sys:String x:Key="LoginLabel">Login</sys:String>
+    <sys:String x:Key="PasswordLabel">Password</sys:String>
+    <sys:String x:Key="LoginButton">Login</sys:String>
+    <sys:String x:Key="RegisterButton">Register</sys:String>
+    <sys:String x:Key="GuestButton">Continue as Guest</sys:String>
+
+    <!-- Errors -->
+    <sys:String x:Key="ErrorEmptyLogin">Enter login.</sys:String>
+    <sys:String x:Key="ErrorEmptyPassword">Enter password.</sys:String>
+    <sys:String x:Key="ErrorWrongUser">User not found or wrong password.</sys:String>
+    <sys:String x:Key="UserExists">A user with this login already exists.</sys:String>
+    <sys:String x:Key="RegisterSuccess">Registration completed successfully.</sys:String>
+    <sys:String x:Key="SettingsApplied">Settings have been applied.</sys:String>
+    <sys:String x:Key="NotificationTitle">Notification</sys:String>
+
+    <sys:String x:Key="MsgCompletePreviousTopics">You must complete previous topics and subtopics first.</sys:String>
+    <sys:String x:Key="MsgSelectTopicFirst">Please select a topic first.</sys:String>
+    <sys:String x:Key="MsgAdminAddTopicsOnly">Only a registered user can add topics.</sys:String>
+    <sys:String x:Key="MsgEnterTopicTitle">Enter a topic title.</sys:String>
+    <sys:String x:Key="MsgAdminAddSubtopicsOnly">Only a registered user can add subtopics.</sys:String>
+    <sys:String x:Key="MsgEnterSubtopicTitle">Enter a subtopic title.</sys:String>
+    <sys:String x:Key="MsgAdminEditOnly">Only a registered user can edit topics.</sys:String>
+    <sys:String x:Key="MsgAdminDeleteOnly">Only a registered user can delete topics.</sys:String>
+    <sys:String x:Key="MsgCannotDeleteRoot">The root topic "Discrete Mathematics" cannot be deleted.</sys:String>
+    <sys:String x:Key="MsgCannotAddSubtopicToRoot">Subtopics cannot be added to the root topic. Use "Add topic".</sys:String>
+
+    <!-- Menu -->
+    <sys:String x:Key="Home">Home</sys:String>
+    <sys:String x:Key="List">List</sys:String>
+    <sys:String x:Key="Settings">Settings</sys:String>
+    <sys:String x:Key="Back">Back</sys:String>
+    <sys:String x:Key="Exit">Exit</sys:String>
+
+    <!-- List -->
+    <sys:String x:Key="Search">Search</sys:String>
+    <sys:String x:Key="MapPanHint">Drag an empty map area to pan. Mouse wheel or buttons — zoom.</sys:String>
+    <sys:String x:Key="MapZoomIn">+</sys:String>
+    <sys:String x:Key="MapZoomOut">−</sys:String>
+    <sys:String x:Key="MapRootTitle">Discrete Mathematics</sys:String>
+    <sys:String x:Key="MapRootIntro">Branch of mathematics on finite structures: sets, graphs, logic, combinatorics, and algorithms. Foundation of computer science and programming.</sys:String>
+    <sys:String x:Key="Add">Add topic</sys:String>
+    <sys:String x:Key="Delete">Delete</sys:String>
+    <sys:String x:Key="Save">Save</sys:String>
+    <sys:String x:Key="TitleLabel">Title</sys:String>
+    <sys:String x:Key="DescriptionLabel">Description</sys:String>
+    <sys:String x:Key="ExampleLabel">Usage example</sys:String>
+    <sys:String x:Key="MarkWorkedButton">Mark as completed</sys:String>
+    <sys:String x:Key="ProgressHeader">Learning progress</sys:String>
+    <sys:String x:Key="ProgressPercent">Progress: &#123;0&#125;%</sys:String>
+
+    <sys:String x:Key="Language">Language</sys:String>
+    <sys:String x:Key="Theme">Theme</sys:String>
+    <sys:String x:Key="LightTheme">Light</sys:String>
+    <sys:String x:Key="DarkTheme">Dark</sys:String>
+    <sys:String x:Key="ApplyText">Apply</sys:String>
+
+    <sys:String x:Key="NewTopic">Enter topic title</sys:String>
+    <sys:String x:Key="NewSubtopic">Enter subtopic title</sys:String>
+    <sys:String x:Key="AddSubtopic">Add subtopic</sys:String>
+    <sys:String x:Key="GuestModeText">Guest mode: only viewing and search are available.</sys:String>
+
+</ResourceDictionary>

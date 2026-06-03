@@ -1,0 +1,32 @@
+[
+  {
+    "Login": "123",
+    "Password": "123",
+    "IsRegistered": true,
+    "IsAdmin": true
+  },
+  {
+    "Login": "\u0432\u0456\u0430\u0456\u0432",
+    "Password": "\u0444\u0456\u0432\u0430",
+    "IsRegistered": true,
+    "IsAdmin": true
+  },
+  {
+    "Login": "daafsda",
+    "Password": "fdasfd",
+    "IsRegistered": true,
+    "IsAdmin": true
+  },
+  {
+    "Login": "\u0456\u043A\u0440\u0435\u0438\u0432\u043C\u0430\u0441\u0456\u0442\u0438",
+    "Password": "\u0440\u0442\u0456\u0430\u0447\u0438 \u0441\u043C",
+    "IsRegistered": true,
+    "IsAdmin": true
+  },
+  {
+    "Login": "Adam",
+    "Password": "123",
+    "IsRegistered": true,
+    "IsAdmin": true
+  }
+]

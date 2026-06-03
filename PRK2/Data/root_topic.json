@@ -1,0 +1,9 @@
+{
+  "TitleUk": "Дискретна математика",
+  "TitleEn": "Discrete Mathematics",
+  "DescriptionUk": "Дискретна математика — розділ математики, що вивчає скінченні або зліченні структури: множини, графи, логіку, комбінаторику, відношення та алгоритми. Вона лежить в основі інформатики, криптографії, теорії обчислень і проєктування програм. На цій карті знань ви послідовно опрацьовуєте теми від базових понять до складніших підтем.",
+  "DescriptionEn": "Discrete mathematics is the branch of mathematics that studies finite or countable structures: sets, graphs, logic, combinatorics, relations, and algorithms. It underpins computer science, cryptography, computability theory, and software design. On this knowledge map you work through topics from basic concepts to more advanced subtopics.",
+  "ExampleUk": "Приклад: перевірка, чи число просте — задача дискретної математики; перевірка ділять чи не ділять використовує скінченну кількість кроків.",
+  "ExampleEn": "Example: testing whether a number is prime is a discrete-math problem; divisibility checks use a finite number of steps.",
+  "Subtopics": []
+}
